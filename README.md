@@ -16,6 +16,10 @@ trunk serve --open        # this computer only
 
 Needs Rust with the `wasm32-unknown-unknown` target and `cargo install trunk --locked`.
 
+## Hosting on GitHub Pages
+
+Pushing to `main` runs `.github/workflows/pages.yml`, which builds with `trunk build --release --public-url ./` (relative URLs, so a project page under `/<repo>/` works). One-time setup: repo **Settings → Pages → Source: GitHub Actions**. To build by hand: `trunk build --release --public-url ./` and publish `dist/`.
+
 Controls: click or tap, drag or flick to scroll, arrows and Enter, number keys 1-9, `M` for the map, `S` (or the STATS button in the bottom bar) for graphs, `P` (or the MENU button) to pause and rest, `Esc` to go back. Gathering waits for a tap or Space before the clock starts; then arrows or WASD (or hold a finger) to move, Space or tap to shoot or pick. On a touch screen a second finger can shoot while the first keeps walking.
 
 Finished missions go on a **Top ten** list (title screen and finish screen). It is kept by each browser, so every phone or computer has its own.
